@@ -1,0 +1,11 @@
+movie_id,title,genre
+M1,The Matrix,Sci-Fi/Action
+M2,Inception,Sci-Fi/Thriller
+M3,Interstellar,Sci-Fi/Drama
+M4,The Notebook,Romance/Drama
+M5,Titanic,Romance/Drama
+M6,La La Land,Romance/Musical
+M7,Blade Runner 2049,Sci-Fi/Drama
+M8,Arrival,Sci-Fi/Drama
+M9,Pride and Prejudice,Romance/Drama
+M10,Dune,Sci-Fi/Adventure
